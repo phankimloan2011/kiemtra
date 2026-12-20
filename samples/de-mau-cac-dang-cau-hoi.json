@@ -1,0 +1,228 @@
+{
+ "id": "de-mau-cac-dang",
+ "title": "Đề mẫu minh họa các dạng câu hỏi",
+ "school": "",
+ "subject": "Tin học",
+ "grade": "3",
+ "duration_min": 10,
+ "kind": "exam",
+ "published": true,
+ "show_results": true,
+ "shuffle_questions": false,
+ "shuffle_options": true,
+ "pick_count": 0,
+ "questions": [
+  {
+   "id": "mau-01",
+   "question_type": "multiple_choice",
+   "points": 1,
+   "content": "Hình nào là bàn phím máy tính? (bấm vào hình để chọn)",
+   "topic": "Bài 3: Các thành phần của máy tính",
+   "difficulty_level": "Mức 1",
+   "options": [
+    {
+     "label": "A",
+     "text": "",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgOTAiIHdpZHRoPSIxMjAiIGhlaWdodD0iOTAiPjxyZWN0IHg9IjE0IiB5PSI4IiB3aWR0aD0iOTIiIGhlaWdodD0iNTYiIHJ4PSI2IiBmaWxsPSIjZGJlYWZlIiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iNCIvPjxyZWN0IHg9IjUyIiB5PSI2NCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjEyIiBmaWxsPSIjMWQ0ZWQ4Ii8+PHJlY3QgeD0iMzQiIHk9Ijc2IiB3aWR0aD0iNTIiIGhlaWdodD0iNiIgcng9IjMiIGZpbGw9IiMxZDRlZDgiLz48L3N2Zz4="
+    },
+    {
+     "label": "B",
+     "text": "",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgOTAiIHdpZHRoPSIxMjAiIGhlaWdodD0iOTAiPjxyZWN0IHg9IjYiIHk9IjIyIiB3aWR0aD0iMTA4IiBoZWlnaHQ9IjQ2IiByeD0iNiIgZmlsbD0iI2ZlZjNjNyIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjQiLz48cmVjdCB4PSIxNCIgeT0iMzAiIHdpZHRoPSIxMCIgaGVpZ2h0PSI4IiByeD0iMiIgZmlsbD0iI2I0NTMwOSIvPjxyZWN0IHg9IjMwIiB5PSIzMCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjgiIHJ4PSIyIiBmaWxsPSIjYjQ1MzA5Ii8+PHJlY3QgeD0iNDYiIHk9IjMwIiB3aWR0aD0iMTAiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiNiNDUzMDkiLz48cmVjdCB4PSI2MiIgeT0iMzAiIHdpZHRoPSIxMCIgaGVpZ2h0PSI4IiByeD0iMiIgZmlsbD0iI2I0NTMwOSIvPjxyZWN0IHg9Ijc4IiB5PSIzMCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjgiIHJ4PSIyIiBmaWxsPSIjYjQ1MzA5Ii8+PHJlY3QgeD0iOTQiIHk9IjMwIiB3aWR0aD0iMTAiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiNiNDUzMDkiLz48cmVjdCB4PSIxNCIgeT0iNDIiIHdpZHRoPSIxMCIgaGVpZ2h0PSI4IiByeD0iMiIgZmlsbD0iI2I0NTMwOSIvPjxyZWN0IHg9IjMwIiB5PSI0MiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjgiIHJ4PSIyIiBmaWxsPSIjYjQ1MzA5Ii8+PHJlY3QgeD0iNDYiIHk9IjQyIiB3aWR0aD0iMTAiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiNiNDUzMDkiLz48cmVjdCB4PSI2MiIgeT0iNDIiIHdpZHRoPSIxMCIgaGVpZ2h0PSI4IiByeD0iMiIgZmlsbD0iI2I0NTMwOSIvPjxyZWN0IHg9Ijc4IiB5PSI0MiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjgiIHJ4PSIyIiBmaWxsPSIjYjQ1MzA5Ii8+PHJlY3QgeD0iOTQiIHk9IjQyIiB3aWR0aD0iMTAiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiNiNDUzMDkiLz48cmVjdCB4PSIxNCIgeT0iNTQiIHdpZHRoPSIxMCIgaGVpZ2h0PSI4IiByeD0iMiIgZmlsbD0iI2I0NTMwOSIvPjxyZWN0IHg9IjMwIiB5PSI1NCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjgiIHJ4PSIyIiBmaWxsPSIjYjQ1MzA5Ii8+PHJlY3QgeD0iNDYiIHk9IjU0IiB3aWR0aD0iMTAiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiNiNDUzMDkiLz48cmVjdCB4PSI2MiIgeT0iNTQiIHdpZHRoPSIxMCIgaGVpZ2h0PSI4IiByeD0iMiIgZmlsbD0iI2I0NTMwOSIvPjxyZWN0IHg9Ijc4IiB5PSI1NCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjgiIHJ4PSIyIiBmaWxsPSIjYjQ1MzA5Ii8+PHJlY3QgeD0iOTQiIHk9IjU0IiB3aWR0aD0iMTAiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiNiNDUzMDkiLz48L3N2Zz4="
+    },
+    {
+     "label": "C",
+     "text": "",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgOTAiIHdpZHRoPSIxMjAiIGhlaWdodD0iOTAiPjxyZWN0IHg9IjM4IiB5PSI4IiB3aWR0aD0iNDQiIGhlaWdodD0iNzQiIHJ4PSIyMiIgZmlsbD0iI2RjZmNlNyIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjQiLz48bGluZSB4MT0iNjAiIHkxPSI4IiB4Mj0iNjAiIHkyPSIzOCIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjQiLz48bGluZSB4MT0iMzgiIHkxPSIzOCIgeDI9IjgyIiB5Mj0iMzgiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSI0Ii8+PC9zdmc+"
+    },
+    {
+     "label": "D",
+     "text": "",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgOTAiIHdpZHRoPSIxMjAiIGhlaWdodD0iOTAiPjxyZWN0IHg9IjMwIiB5PSI4IiB3aWR0aD0iNjAiIGhlaWdodD0iMjYiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzZiMjFhOCIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHJlY3QgeD0iMTAiIHk9IjM0IiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjM2IiByeD0iNiIgZmlsbD0iI2YzZThmZiIgc3Ryb2tlPSIjNmIyMWE4IiBzdHJva2Utd2lkdGg9IjQiLz48cmVjdCB4PSIzNCIgeT0iNTYiIHdpZHRoPSI1MiIgaGVpZ2h0PSIyNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNmIyMWE4IiBzdHJva2Utd2lkdGg9IjQiLz48L3N2Zz4="
+    }
+   ],
+   "correct_answer": "B",
+   "explanation": "Bàn phím có nhiều phím nhỏ xếp thành hàng."
+  },
+  {
+   "id": "mau-02",
+   "question_type": "matching",
+   "points": 2,
+   "content": "Ghép mỗi thiết bị với công dụng phù hợp.",
+   "topic": "Bài 3: Các thành phần của máy tính",
+   "difficulty_level": "Mức 2",
+   "pairs": [
+    {
+     "left": "Bàn phím",
+     "right": "Nhập chữ và số"
+    },
+    {
+     "left": "Chuột",
+     "right": "Điều khiển con trỏ"
+    },
+    {
+     "left": "Màn hình",
+     "right": "Hiển thị hình ảnh"
+    },
+    {
+     "left": "Máy in",
+     "right": "In ra giấy"
+    }
+   ],
+   "explanation": "Mỗi thiết bị có một công dụng riêng."
+  },
+  {
+   "id": "mau-03",
+   "question_type": "ordering",
+   "points": 1.5,
+   "content": "Sắp xếp các bước dùng máy tính theo đúng thứ tự.",
+   "topic": "Bài 2: Xử lí thông tin",
+   "difficulty_level": "Mức 2",
+   "items": [
+    "Bật nguồn máy tính",
+    "Chờ máy khởi động xong",
+    "Mở phần mềm cần dùng",
+    "Làm việc với phần mềm",
+    "Lưu bài và tắt máy"
+   ],
+   "explanation": "Phải bật máy và chờ máy sẵn sàng trước khi mở phần mềm."
+  },
+  {
+   "id": "mau-04",
+   "question_type": "fill_blank",
+   "points": 1,
+   "content": "Bàn phím là thiết bị ___ , còn màn hình là thiết bị ___ .",
+   "topic": "Bài 3: Các thành phần của máy tính",
+   "difficulty_level": "Mức 2",
+   "blanks": [
+    [
+     "vào",
+     "nhập"
+    ],
+    [
+     "ra",
+     "hiển thị"
+    ]
+   ],
+   "explanation": "Thiết bị vào đưa thông tin vào máy, thiết bị ra đưa thông tin ra cho người dùng."
+  },
+  {
+   "id": "mau-05",
+   "question_type": "true_false",
+   "points": 1,
+   "content": "Em hãy chọn Đúng hoặc Sai cho từng ý.",
+   "topic": "Bài 4: Sử dụng máy tính an toàn",
+   "difficulty_level": "Mức 2",
+   "statements": [
+    {
+     "text": "Nên ngồi cách màn hình khoảng 50 đến 80 cm.",
+     "correct": true
+    },
+    {
+     "text": "Nên nhìn màn hình liên tục nhiều giờ không nghỉ.",
+     "correct": false
+    }
+   ]
+  },
+  {
+   "id": "mau-06",
+   "question_type": "short_answer",
+   "points": 0.5,
+   "content": "Thiết bị nào dùng để in văn bản ra giấy? (viết tên thiết bị)",
+   "topic": "Bài 3: Các thành phần của máy tính",
+   "difficulty_level": "Mức 1",
+   "accepted_answers": [
+    "máy in"
+   ]
+  },
+  {
+   "id": "mau-07",
+   "question_type": "multiple_choice",
+   "points": 0.5,
+   "content": "Khi muốn bảo vệ mắt, em nên làm gì?",
+   "topic": "Bài 4: Sử dụng máy tính an toàn",
+   "difficulty_level": "Mức 1",
+   "options": [
+    {
+     "label": "A",
+     "text": "Nhìn màn hình thật gần"
+    },
+    {
+     "label": "B",
+     "text": "Chơi máy tính cả ngày"
+    },
+    {
+     "label": "C",
+     "text": "Nghỉ giải lao cho mắt đều đặn"
+    }
+   ],
+   "correct_answer": "C",
+   "explanation": "Cần cho mắt nghỉ ngơi đều đặn."
+  },
+  {
+   "id": "mau-08",
+   "question_type": "essay",
+   "points": 2,
+   "content": "Em hãy nêu hai việc làm để giữ gìn sức khỏe khi dùng máy tính.",
+   "topic": "Bài 4: Sử dụng máy tính an toàn",
+   "difficulty_level": "Mức 3"
+  },
+  {
+   "id": "mau-09",
+   "question_type": "multi_choice",
+   "points": 1,
+   "content": "Máy tính có thể giúp em làm được những việc gì? (Chọn 2)",
+   "topic": "Bài 1: Thông tin và máy tính",
+   "difficulty_level": "Mức 1",
+   "options": [
+    {
+     "label": "A",
+     "text": "Máy tính giúp em nghe nhạc và xem phim"
+    },
+    {
+     "label": "B",
+     "text": "Học giỏi mà không cần cố gắng"
+    },
+    {
+     "label": "C",
+     "text": "Máy tính giúp em vẽ tranh và học toán"
+    }
+   ],
+   "correct_answers": [
+    "A",
+    "C"
+   ],
+   "explanation": "Máy tính là công cụ hỗ trợ, không thay em học."
+  },
+  {
+   "id": "mau-10",
+   "question_type": "matching",
+   "points": 2,
+   "content": "Ghép hình thiết bị với công dụng phù hợp.",
+   "topic": "Bài 3: Các thành phần của máy tính",
+   "difficulty_level": "Mức 2",
+   "pairs": [
+    {
+     "left": "",
+     "left_image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgOTAiIHdpZHRoPSIxMjAiIGhlaWdodD0iOTAiPjxyZWN0IHg9IjE0IiB5PSI4IiB3aWR0aD0iOTIiIGhlaWdodD0iNTYiIHJ4PSI2IiBmaWxsPSIjZGJlYWZlIiBzdHJva2U9IiMxZDRlZDgiIHN0cm9rZS13aWR0aD0iNCIvPjxyZWN0IHg9IjUyIiB5PSI2NCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjEyIiBmaWxsPSIjMWQ0ZWQ4Ii8+PHJlY3QgeD0iMzQiIHk9Ijc2IiB3aWR0aD0iNTIiIGhlaWdodD0iNiIgcng9IjMiIGZpbGw9IiMxZDRlZDgiLz48L3N2Zz4=",
+     "right": "Hiển thị hình ảnh"
+    },
+    {
+     "left": "",
+     "left_image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgOTAiIHdpZHRoPSIxMjAiIGhlaWdodD0iOTAiPjxyZWN0IHg9IjYiIHk9IjIyIiB3aWR0aD0iMTA4IiBoZWlnaHQ9IjQ2IiByeD0iNiIgZmlsbD0iI2ZlZjNjNyIgc3Ryb2tlPSIjYjQ1MzA5IiBzdHJva2Utd2lkdGg9IjQiLz48cmVjdCB4PSIxNCIgeT0iMzAiIHdpZHRoPSIxMCIgaGVpZ2h0PSI4IiByeD0iMiIgZmlsbD0iI2I0NTMwOSIvPjxyZWN0IHg9IjMwIiB5PSIzMCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjgiIHJ4PSIyIiBmaWxsPSIjYjQ1MzA5Ii8+PHJlY3QgeD0iNDYiIHk9IjMwIiB3aWR0aD0iMTAiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiNiNDUzMDkiLz48cmVjdCB4PSI2MiIgeT0iMzAiIHdpZHRoPSIxMCIgaGVpZ2h0PSI4IiByeD0iMiIgZmlsbD0iI2I0NTMwOSIvPjxyZWN0IHg9Ijc4IiB5PSIzMCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjgiIHJ4PSIyIiBmaWxsPSIjYjQ1MzA5Ii8+PHJlY3QgeD0iOTQiIHk9IjMwIiB3aWR0aD0iMTAiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiNiNDUzMDkiLz48cmVjdCB4PSIxNCIgeT0iNDIiIHdpZHRoPSIxMCIgaGVpZ2h0PSI4IiByeD0iMiIgZmlsbD0iI2I0NTMwOSIvPjxyZWN0IHg9IjMwIiB5PSI0MiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjgiIHJ4PSIyIiBmaWxsPSIjYjQ1MzA5Ii8+PHJlY3QgeD0iNDYiIHk9IjQyIiB3aWR0aD0iMTAiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiNiNDUzMDkiLz48cmVjdCB4PSI2MiIgeT0iNDIiIHdpZHRoPSIxMCIgaGVpZ2h0PSI4IiByeD0iMiIgZmlsbD0iI2I0NTMwOSIvPjxyZWN0IHg9Ijc4IiB5PSI0MiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjgiIHJ4PSIyIiBmaWxsPSIjYjQ1MzA5Ii8+PHJlY3QgeD0iOTQiIHk9IjQyIiB3aWR0aD0iMTAiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiNiNDUzMDkiLz48cmVjdCB4PSIxNCIgeT0iNTQiIHdpZHRoPSIxMCIgaGVpZ2h0PSI4IiByeD0iMiIgZmlsbD0iI2I0NTMwOSIvPjxyZWN0IHg9IjMwIiB5PSI1NCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjgiIHJ4PSIyIiBmaWxsPSIjYjQ1MzA5Ii8+PHJlY3QgeD0iNDYiIHk9IjU0IiB3aWR0aD0iMTAiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiNiNDUzMDkiLz48cmVjdCB4PSI2MiIgeT0iNTQiIHdpZHRoPSIxMCIgaGVpZ2h0PSI4IiByeD0iMiIgZmlsbD0iI2I0NTMwOSIvPjxyZWN0IHg9Ijc4IiB5PSI1NCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjgiIHJ4PSIyIiBmaWxsPSIjYjQ1MzA5Ii8+PHJlY3QgeD0iOTQiIHk9IjU0IiB3aWR0aD0iMTAiIGhlaWdodD0iOCIgcng9IjIiIGZpbGw9IiNiNDUzMDkiLz48L3N2Zz4=",
+     "right": "Nhập chữ và số"
+    },
+    {
+     "left": "",
+     "left_image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgOTAiIHdpZHRoPSIxMjAiIGhlaWdodD0iOTAiPjxyZWN0IHg9IjM4IiB5PSI4IiB3aWR0aD0iNDQiIGhlaWdodD0iNzQiIHJ4PSIyMiIgZmlsbD0iI2RjZmNlNyIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjQiLz48bGluZSB4MT0iNjAiIHkxPSI4IiB4Mj0iNjAiIHkyPSIzOCIgc3Ryb2tlPSIjMTU4MDNkIiBzdHJva2Utd2lkdGg9IjQiLz48bGluZSB4MT0iMzgiIHkxPSIzOCIgeDI9IjgyIiB5Mj0iMzgiIHN0cm9rZT0iIzE1ODAzZCIgc3Ryb2tlLXdpZHRoPSI0Ii8+PC9zdmc+",
+     "right": "Điều khiển con trỏ"
+    },
+    {
+     "left": "",
+     "left_image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgOTAiIHdpZHRoPSIxMjAiIGhlaWdodD0iOTAiPjxyZWN0IHg9IjMwIiB5PSI4IiB3aWR0aD0iNjAiIGhlaWdodD0iMjYiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzZiMjFhOCIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHJlY3QgeD0iMTAiIHk9IjM0IiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjM2IiByeD0iNiIgZmlsbD0iI2YzZThmZiIgc3Ryb2tlPSIjNmIyMWE4IiBzdHJva2Utd2lkdGg9IjQiLz48cmVjdCB4PSIzNCIgeT0iNTYiIHdpZHRoPSI1MiIgaGVpZ2h0PSIyNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjNmIyMWE4IiBzdHJva2Utd2lkdGg9IjQiLz48L3N2Zz4=",
+     "right": "In ra giấy"
+    }
+   ]
+  }
+ ]
+}
